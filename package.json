@@ -1,0 +1,49 @@
+{
+  "name": "sales-monitor2",
+  "private": true,
+  "packageManager": "yarn@4.13.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "prepare": "husky",
+    "clear-cache": "rm -rf node_modules && yarn cache clean",
+    "reset": "yarn clear-cache && yarn install",
+    "all:build": "yarn workspaces foreach -A -p run build",
+    "all:lint": "yarn workspaces foreach -A -p run lint",
+    "all:lint-types": "oxlint packages --type-aware",
+    "frontend:start": "yarn workspace frontend dev",
+    "frontend:build": "yarn workspace frontend build",
+    "frontend:lint": "yarn workspace frontend lint",
+    "frontend:lint-fix": "yarn workspace frontend lint --fix",
+    "frontend:preview": "yarn workspace frontend preview",
+    "backend:start": "yarn workspace backend start:dev",
+    "backend:build": "yarn workspace backend build",
+    "backend:lint": "yarn workspace backend lint",
+    "backend:test": "yarn workspace backend test",
+    "migration:create": "yarn workspace backend migration:create",
+    "migration:run": "yarn workspace backend migration:run",
+    "migration:revert": "yarn workspace backend migration:revert",
+    "migration:show": "yarn workspace backend migration:show",
+    "shared:start": "yarn workspace shared start",
+    "shared:build": "yarn workspace shared build",
+    "shared:lint": "yarn workspace shared lint",
+    "history:start": "yarn workspace history-writer start:dev",
+    "history:build": "yarn workspace history-writer build",
+    "history:lint": "yarn workspace history-writer lint",
+    "calculator:start": "yarn workspace indicators-calculator start:dev",
+    "calculator:build": "yarn workspace indicators-calculator build",
+    "calculator:lint": "yarn workspace indicators-calculator lint"
+  },
+  "devDependencies": {
+    "@types/node": "25.5.0",
+    "husky": "9.1.7",
+    "oxfmt": "0.43.0",
+    "oxlint": "1.58.0",
+    "oxlint-tsgolint": "0.17.4",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.57.0",
+    "vite": "7.3.1",
+    "vite-tsconfig-paths": "6.1.1"
+  }
+}

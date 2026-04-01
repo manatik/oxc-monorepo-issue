@@ -1,0 +1,57 @@
+/*.iml
+**/node_modules
+/.env
+**/config.yaml
+**/build
+**/indicators-calculator.yaml
+
+# Yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# compiled output
+dist
+tmp
+/out-tsc
+
+
+# IDEs and editors
+/.agents
+/skills-lock.json
+/.vscode
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+/typings
+tsconfig.build.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# System Files
+.DS_Store
+Thumbs.db
+
+docker-compose.dev.yaml

@@ -1,0 +1,20 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "files": [],
+  "include": ["src", "tests"],
+  "references": [{ "path": "../shared" }],
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "../../dist/backend/src",
+    "module": "commonjs",
+    "declaration": true,
+    "preserveSymlinks": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "useUnknownInCatchVariables": true,
+    "sourceMap": true,
+    "incremental": true,
+    "skipLibCheck": true
+  }
+}
