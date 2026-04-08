@@ -1,7 +1,6 @@
 {
   "name": "sales-monitor2",
   "private": true,
-  "packageManager": "yarn@4.13.0",
   "workspaces": [
     "packages/*"
   ],
@@ -11,7 +10,6 @@
     "reset": "yarn clear-cache && yarn install",
     "all:build": "yarn workspaces foreach -A -p run build",
     "all:lint": "yarn workspaces foreach -A -p run lint",
-    "all:lint-types": "oxlint packages --type-aware",
     "frontend:start": "yarn workspace frontend dev",
     "frontend:build": "yarn workspace frontend build",
     "frontend:lint": "yarn workspace frontend lint",
@@ -38,8 +36,8 @@
   "devDependencies": {
     "@types/node": "25.5.0",
     "husky": "9.1.7",
-    "oxfmt": "0.43.0",
-    "oxlint": "1.58.0",
+    "oxfmt": "0.44.0",
+    "oxlint": "1.59.0",
     "oxlint-tsgolint": "0.17.4",
     "typescript": "5.9.3",
     "typescript-eslint": "8.57.0",

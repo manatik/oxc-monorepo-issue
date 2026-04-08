@@ -1,0 +1,9 @@
+{
+  "$schema": "../../node_modules/oxlint/configuration_schema.json",
+  "extends": ["../../.oxlintrc.json"],
+  "plugins": ["node"],
+  "ignorePatterns": ["oxlint.config.ts", "jest.config.js", "jest.setup.ts"],
+  "rules": {
+    "no-console": "warn"
+  }
+}

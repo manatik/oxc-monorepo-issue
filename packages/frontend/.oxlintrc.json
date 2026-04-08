@@ -1,0 +1,14 @@
+{
+  "$schema": "../../node_modules/oxlint/configuration_schema.json",
+  "extends": ["../../.oxlintrc.json"],
+  "env": {
+    "builtin": true,
+    "browser": true
+  },
+  "globals": {},
+  "ignorePatterns": ["**/public/**", "*.config.ts", "*.config.mjs"],
+  "plugins": ["react", "react-perf"],
+  "rules": {
+    "import/no-unassigned-import": "warn"
+  }
+}
